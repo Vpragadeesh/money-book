@@ -1,0 +1,29 @@
+{
+  "expo": {
+    "name": "MoneyBook",
+    "slug": "moneybook",
+    "scheme": "moneybook",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/icon.png",
+    "userInterfaceStyle": "automatic",
+    "ios": {
+      "supportsTablet": true,
+      "bundleIdentifier": "com.moneybook.moneybook"
+    },
+    "android": {
+      "package": "com.moneybook.moneybook",
+      "adaptiveIcon": {
+        "backgroundColor": "#F4F1EA",
+        "foregroundImage": "./assets/android-icon-foreground.png",
+        "backgroundImage": "./assets/android-icon-background.png",
+        "monochromeImage": "./assets/android-icon-monochrome.png"
+      },
+      "predictiveBackGestureEnabled": false
+    },
+    "web": {
+      "favicon": "./assets/favicon.png"
+    },
+    "plugins": ["expo-sqlite", "expo-font", "expo-status-bar"]
+  }
+}
